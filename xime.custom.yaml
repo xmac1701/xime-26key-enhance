@@ -114,9 +114,9 @@ keyboard:
       # ── 第2行 : 字母 ──
       q: { tap: "q", long_press: { values: ["Q"] }, swipe_up: "`" }
       w: { tap: "w", long_press: { values: ["W"] }, swipe_up: "~" }
-      e: { tap: "e", long_press: { values: ["E"] }, swipe_up: "-" }
-      r: { tap: "r", long_press: { values: ["R"] }, swipe_up: "=" }
-      t: { tap: "t", long_press: { values: ["T"] }, swipe_up: "+" }
+      e: { tap: "e", long_press: { values: ["E"] }, swipe_up: "+" }
+      r: { tap: "r", long_press: { values: ["R"] }, swipe_up: "-" }
+      t: { tap: "t", long_press: { values: ["T"] }, swipe_up: "=" }
       y: { tap: "y", long_press: { values: ["Y"] }, swipe_up: "_" }
       u: { tap: "u", long_press: { values: ["U"] }, swipe_up: "{" }
       i: { tap: "i", long_press: { values: ["I"] }, swipe_up: "}" }
